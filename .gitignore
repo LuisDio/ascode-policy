@@ -1,0 +1,55 @@
+# .gitignore for a Go project
+
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Build and output directories
+/bin/
+/build/
+/dist/
+/_*
+
+# Go package objects and vendor
+pkg/
+vendor/
+
+# Test / coverage
+coverage.out
+*.coverprofile
+
+# Generated files (protos, codegen)
+*.pb.go
+*.gen.go
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs and temp
+*.log
+tmp/
+temp/
+
+# Terraform
+.terraform/
+
+# Node (if frontend assets exist)
+node_modules/
+
+# Docker overrides
+docker-compose.override.yml
